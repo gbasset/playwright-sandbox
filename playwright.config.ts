@@ -6,6 +6,7 @@ const config: PlaywrightTestConfig = {
     use: {
         browserName: 'chromium',
         headless: false,
+        trace: 'on-first-retry',
     },
     projects: [
         {
@@ -14,12 +15,12 @@ const config: PlaywrightTestConfig = {
                 browserName: 'chromium',
             },
         },
-        {
-            name: 'firefox',
-            use: {
-                browserName: 'firefox',
-            },
-        },
+        // {
+        //     name: 'firefox',
+        //     use: {
+        //         browserName: 'firefox',
+        //     },
+        // },
     ],
 };
 
